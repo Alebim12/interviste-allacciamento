@@ -1,4 +1,4 @@
-INTERVISTE ALLACCIAMENTO - versione web (v1.5)
+INTERVISTE ALLACCIAMENTO - versione web (v1.6)
 =================================================
 
 Contenuto della cartella
